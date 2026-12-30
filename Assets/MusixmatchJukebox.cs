@@ -193,7 +193,7 @@ public sealed class MusixmatchJukebox : ModdedModule
         }
     }
 
-    private string TwitchHelpMessage = "!{0} 123";
+    private string TwitchHelpMessage = "!{0} <numbers> | Numbers are in reading order | ex. !{0} 123";
 
     private KMSelectable[] ProcessTwitchCommand(string command)
     {

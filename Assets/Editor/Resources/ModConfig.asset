@@ -15,7 +15,7 @@ MonoBehaviour:
   title: The Musixmatch Jukebox
   author: UnrulyJuli3
   description: this is too many possibilities
-  version: 1.0
+  version: 1.1
   outputFolder: C:\Program Files (x86)\Steam\steamapps\common\Keep Talking and Nobody
     Explodes\mods
   previewImage: {fileID: 2800000, guid: fc000acb3010f3a4fb1236f285f3a418, type: 3}
